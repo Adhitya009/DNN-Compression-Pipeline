@@ -11,7 +11,6 @@ Huffman coding implemented from scratch.
 ## Project Structure
 
 ```
-Final_Project/
 │
 ├── main.py                        # Entry point — runs full pipeline
 ├── eval.py                        # Standalone evaluator for downloaded models
